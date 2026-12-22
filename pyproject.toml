@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openpatent-cn"
+version = "0.1.0"
+authors = [{name = "OpenPatent Contributors"}]
+description = "Offline Chinese patent search for people and AI agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = ["duckdb==1.4.5"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.26,<2"]
+
+[project.scripts]
+openpatent = "openpatent.cli:main"
+
+[tool.setuptools]
+packages = ["openpatent"]

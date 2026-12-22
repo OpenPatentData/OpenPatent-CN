@@ -1,0 +1,10 @@
+.venv*/
+.local/
+data/
+artifacts/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.DS_Store
